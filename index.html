@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1 and 2</title>
+</head>
+<style>
+    .container{
+        border:1px solid lightgrey;
+        width:220px;
+        height: 150px;
+        padding: 20px;
+        margin: 20px auto;
+    }
+    .content{
+        text-align: center;
+        margin-top: 30px;
+    }
+    .login{
+        border:1px solid lightgrey;
+        width:220px;
+        margin: 20px auto;
+        padding: 20px;
+        display:none;
+    }
+    .textbox{
+        margin: 5px 0px;
+        width: 95%;
+        padding:5px 0;
+    }
+    .btn{
+        width: 98%;
+        border: none;
+        background-color: black;
+        color:white;
+        padding:5px;
+        cursor: pointer;
+    }
+</style>
+<body>
+    <div class="container">
+        <input type="date" placeholder="Enter Date of birth" id="dob">
+        <button id="btnAge" onclick="findAge()">Find</button>
+        <div class="content">
+            <label for="" id="label"></label>
+        </div>
+    </div>
+
+    <div class="login">
+        <div>
+            <input type="text" placeholder="Enter Email" id="email" class="textbox">
+        </div>
+        <div>
+            <input type="password" placeholder="Password" id="password" class="textbox">
+        </div>
+        <button class="btn" onclick="authenticate()">Login</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
